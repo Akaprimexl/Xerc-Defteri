@@ -40,3 +40,9 @@ Android emulator üçün Expo terminalında `a` düyməsini basın. Expo Go ilə
 - TypeScript
 
 Xərclər hazırda yaddaşda saxlanılır; tətbiq bağlananda siyahı sıfırlanır.
+
+
+## Demo
+
+![Xərc formasının demo animasiyası](docs/xerc-formasi-demo.gif)
+
