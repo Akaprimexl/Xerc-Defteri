@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Ders 9 Xerc Formasi",
+    "slug": "ders-9-xerc-formasi",
+    "version": "1.0.0",
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
