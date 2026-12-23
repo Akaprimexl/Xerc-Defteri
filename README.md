@@ -44,5 +44,7 @@ Xərclər hazırda yaddaşda saxlanılır; tətbiq bağlananda siyahı sıfırla
 
 ## Demo
 
-![Xərc formasının demo animasiyası](docs/xerc-formasi-demo.gif)
+![Xərc formasının demo animasiyası](docs/xerc-defteri-ekran.png)
+
+
 
